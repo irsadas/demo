@@ -7,3 +7,4 @@ void main(){
     b = 10 ;
     printf(a + b);
 }
+printf("dark mode");
